@@ -1,0 +1,17 @@
+elements,tier,substance,source
+"Ir,N",A,IrN2,https://doi.org/10.1103/PhysRevLett.96.155501
+"N,Rh",A,RhN2,https://doi.org/10.1021/ic402885k
+"Co,Mn,Ni,O",A,NiCoMnO4,https://doi.org/10.1039/C6RA00960C
+"Cu,In,Sn",B,"Cu(In,Sn)2 (compositionally variable interfacial intermetallic)",https://doi.org/10.1016/j.jallcom.2017.12.355
+"Ga,K,O",A,K2O·5Ga2O3,https://www.sciencedirect.com/science/article/pii/0022459676901626
+"Cu,O,Y",A,CuYO2,https://doi.org/10.1016/0022-4596(83)90117-2
+"Fe,N,Nd",B,Nd2Fe17Nx,https://doi.org/10.1016/0925-8388(92)90044-A
+"C,N,Zr",B,Zr-C-N carbonitride coating (reported as fcc-Zr2CN),https://doi.org/10.1016/j.jare.2020.11.010
+"Fe,Ga,O",A,GaFeO3,https://www.sciencedirect.com/science/article/pii/S0925838809024050
+"C,N,Se,Zn",C,Zn(NCSe)2,https://doi.org/10.1002/zaac.201100111
+"C,F,O,Sr",A,Sr(CF3COO)2,https://doi.org/10.1021/acs.inorgchem.5b02081
+"La,O,Pb,Ti",B,(Pb1-1.5xLax□0.5x)TiO3,https://doi.org/10.1016/j.heliyon.2020.e03389
+"Ag,F,Nb,O",B,silver niobium oxyfluorides (SNOF),https://doi.org/10.1149/1.3213565
+"C,F,O,V",A,V(O2CCF3)3,https://doi.org/10.1080/00945718108055998
+"B,Ir",A,beta-Ir4B5,https://doi.org/10.1021/acs.inorgchem.8b01541
+"B,Na",A,Na3B20,https://doi.org/10.1016/j.solidstatesciences.2020.106166
