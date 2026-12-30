@@ -1,0 +1,17 @@
+elements,tier,substance,source
+"Ir,N",A,IrN2,https://doi.org/10.1103/PhysRevLett.96.155501
+"N,Rh",A,RhN2,https://doi.org/10.1021/ic402885k
+"Co,Mn,Ni,O",A,NiCoMnO4,https://doi.org/10.1039/C6RA00960C
+"Cu,In,Sn",B,"Cu(In,Sn)2 [variable composition]",https://www.sciencedirect.com/science/article/pii/S092583881734570X
+"Ga,K,O",A,K2O.5Ga2O3,https://www.sciencedirect.com/science/article/pii/0022459676901626
+"Cu,O,Y",A,YCuO2,https://www.sciencedirect.com/science/article/pii/0022459683901172
+"Fe,N,Nd",B,Nd2Fe17Nx,https://www.sciencedirect.com/science/article/pii/092583889290044A
+"C,N,Zr",B,ZrCxNy,https://pmc.ncbi.nlm.nih.gov/articles/PMC8020350/
+"Fe,Ga,O",A,GaFeO3,https://www.sciencedirect.com/science/article/pii/S0925838809024050
+"C,N,Se,Zn",C,Zn(SeCN)2,https://doi.org/10.1002/zaac.201100111
+"C,F,O,Sr",A,Sr(CF3COO)2,https://doi.org/10.1021/acs.inorgchem.5b02081
+"La,O,Pb,Ti",B,Pb(1-x)La(x)Ti(1-x/4)O3,https://pmc.ncbi.nlm.nih.gov/articles/PMC7016246/
+"Ag,F,Nb,O",B,silver niobium oxyfluorides (SNOF),https://doi.org/10.1149/1.3213565
+"C,F,O,V",A,V(O2CCF3)3,https://doi.org/10.1080/00945718108055998
+"B,Ir",A,beta-Ir4B5,https://doi.org/10.1021/acs.inorgchem.8b01541
+"B,Na",A,Na3B20,https://doi.org/10.1016/j.solidstatesciences.2020.106166
